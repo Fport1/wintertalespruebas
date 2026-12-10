@@ -1,2736 +1,2706 @@
 {
   "id": "wintertalespruebas",
   "name": "WinterTales(pruebas)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minecraft": "1.21.1",
   "modloader": "fabric",
   "modloaderVersion": "0.20.1",
-  "filesZip": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip",
+  "filesZip": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip",
   "files": [
     {
       "path": "mods/AchievementOptimizer-fabric-1.21.1-2.1.0.jar",
       "sha256": "d430573927f20c9445042672e0e79822793021cde25bf2bbcad8524f0265954a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/almanac-fabric-1.21.1-1.26.11.1.jar",
       "sha256": "72a6b1a6781b87c93905f999ebef929e96d1d25e64979fd4f34cbb8b3220ce4d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
       "sha256": "9a19cec1294b1bc708392a08e6926dcb85d7378ec5ad909a4b6fcb8bc3bfeaa2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/architectury-13.0.12-fabric.jar",
       "sha256": "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/async-fabric-0.2.0+alpha-1.21.1.jar.disabled",
       "sha256": "142dc48fc3f8d01aa8ba7b98f7177bda91abb1ffb846bc50081663cd04fa1db2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/async-pack-scan-0.2.5.jar.disabled",
       "sha256": "0c490a35b7c68ff852b9578570861e7d1e68efae6824dd141adfbd5148f785fd",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/AsyncParticles-21.1.4.14+1.21.1.jar",
       "sha256": "f5a113296288f3e9b04726f1e4ee0bce82f6dde22db216d9a511e85f501fed56",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/attributefix-fabric-1.21.1-21.1.3.jar",
       "sha256": "eb7a22da2eb35370c41545b8bfa3c562cf161647254d2e1527b8305ccf67bf07",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/badhorsefix-fabric-4.0.0.jar",
       "sha256": "040429c9b26e68270ad9c7accfdc864b6b6979369aba400d3a4ce729ac11a5a3",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
       "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/boatiview-fabric-0.0.6-1.21.1.jar",
       "sha256": "0aa803cc2c2a5162c4b3e0192028f91db5666471e87bca15af7d7d4f36588a3d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
       "sha256": "df2dd3a3e75f2dbf56baf9bdb6cc0007f9c0efb0f2b2067f047ddf98ea1b49d8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/capes-1.5.4+1.21-fabric.jar",
       "sha256": "ed7f2384319bd2e4804713a98d3bfd081c2f701f57db3629d3991dd22c138351",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/chatanimation-fabric-1.3.5+mc1.21.jar",
       "sha256": "883b0dc4f33d271bfc4be92341e28ac42f0c1e255e28ea9b63c892aa7207d861",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/cloth-config-15.0.140-fabric.jar",
       "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
       "sha256": "49e406cb2872e24a2d2dbe461b93f0c8fbee1748d14c2a941e54f785e3a1e1a7",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/conditionalvideos-fabric-1.21.1-1.6.1.jar.disabled",
       "sha256": "6b8c39d2c133aa96a3e13c2eb3db0d16d76b6ce9b8d56dfa9e7af09af2dd68a5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
       "sha256": "810f00498accd2e95ff2263055b1e86c7ef1e93ab778cdc48eb91e7113b1e2ba",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/customlights-1.21.1-1.0.2.jar",
       "sha256": "8c1bd907feffd7fbf9d9f270000f683b59cb879a22d2b29b777c850e708f2f9f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/cwb-5.0.0+1.21.0.fabric.jar",
       "sha256": "846ffdf1fa896c1479dacb01858a8edef21f1bc4ae02b0bafe27b7a55f4e795c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/DecorativeBlocks-Reborn-fabric-1.21.1-6.0.2.jar",
       "sha256": "d32b372293f086307fdbfed793ee8dd59eee2b540836b37bc06a40a83b078b72",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/dimthread-FABRIC-mc1.21.1-v1.2.1.jar.disabled",
       "sha256": "09f3c8be510de8a0f92f251c50fe837885734f6cdd593eb4442693c6a045d2dd",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/disconnect-packet-fix-fabric-2.0.0.jar.disabled",
       "sha256": "28b516da6b4c6f2325bf984d05d21c139eded77904ec5275076ea5c41532bc83",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/dustydecorations-fabric+1.21.1-2.3.2.jar",
       "sha256": "e0c1f93de60f9eaf9dbb87fffbdebaf6aab0a1a1916c2183ba4c22df306a71a3",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
       "sha256": "f66b13835282603bd6f8902faa5142e1311bb6393496b04a5df7008415b2fdf8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/enhancedblockentities-0.10.2+1.21.jar",
       "sha256": "61396ddd5990ae8177165492067c4b02e2ebacbd7be3e97eb37a46aae13c9679",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/entity-view-distance-1.3.0+1.21.jar",
       "sha256": "99e91de643eb2cc5b385f7ae6210a20cebbcb1ae3080488f535185343f68e49d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
       "sha256": "6bb30c1998c26563ba8b95cdc191cda8490a941c823149c4300a363353ae5175",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/entity_model_features-3.3.16-1.21-fabric.jar",
       "sha256": "c5cb26d53a6286a5eda7a10585d48ad91a49291dfd5e21b72117a1f220f9906b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/entity_texture_features-7.2.9-1.21-fabric.jar",
       "sha256": "a2cfe493865796d81d6b8ab1b1de0ceb2a4744417479cda179aab4315833c2ea",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/explosive-enhancement-1.3.2-1.21-1.21.1.jar",
       "sha256": "65467fdb249a6c87150cdc90ffd6bda3e06ee5a68aef0bdf004ddea920207eb1",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/fabric-api-0.116.19+1.21.1.jar",
       "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
       "sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/fallingleaves-1.17.1+1.21.1.jar",
       "sha256": "67e2071d6c25e2638573e6ee91a146b77e38d77edddbb26f45006ab878ebca77",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/fancytoasts-1.6.0-fabric-1.21.1.jar",
       "sha256": "21305ee7c86fe34d8094d7f7613f0d9d0f00dbd7162b1b6ccab29a99c3fbf900",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/fast-ip-ping-v1.0.12-mc1.21.1-fabric.jar",
       "sha256": "6d71e9b0dc2812251642d38a81e565c4437954f755bf53bd102bfaa014d72eb2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/fastquit-3.0.0+1.20.6.jar",
       "sha256": "313369c36d3f63d42c01851eaba903f726b5f81a08b432aa6ec8590658625c74",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/Female-Gender-Mod-fabric-3.2.1+1.21.jar",
       "sha256": "7d3f94ef5306921fc0133a29716e3ddc1a1a3268fd29bfc56e6a787761efc980",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/ferritecore-7.0.3-fabric.jar",
       "sha256": "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
       "sha256": "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/fragmentum-5.6.0+1.21.1-fabric.jar",
       "sha256": "4337a02dcc89bc5562146fe68e3ba7304f3e61758f910a756c10cafd66fe997a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/fzzy_config-0.7.7+1.21.jar",
       "sha256": "8183d6bf61e2b222bd628e0d3f6a01da50839244054e27ba4532e1768d709b8f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
       "sha256": "e43820bb3e833aa04d7ceeedbb577e7d09402494920dceb1c782ad5ebb64da8b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/gendermodpehkuifix-1.0.0.jar",
       "sha256": "23ae159ee002d60b78d8b5f2965c0c03897e2f08643c00eea234601e4fe328ae",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/Gnetum-4.6.5+1.21.1-fabric.jar",
       "sha256": "0b0ad43ad0d43d42d7f285ab4faa0727dd980511cbd9f462f4a3ba4bca2aaf82",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/GPUBooster-1.3.1-1.21-1.21.1.jar",
       "sha256": "f7c16dfd9ec04122f16aa70c73a50de7aa15fe63050fa21bf3055b354417b1ff",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/handcrafted-fabric-1.21.1-4.0.3.jar",
       "sha256": "9609c27e2eeaed4c633ade2d68ad980cfbed0442a10239846a67e9c62bc1b230",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
       "sha256": "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/immersive-hotbar-1.3.0-1.21-1.21.1.jar",
       "sha256": "117656838d61843d410d26061814936caab5321ef7a6118496956cb6e2ae3b22",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/immersive-portals-6.0.6-mc1.21.1-fabric.jar.disabled",
       "sha256": "07c95e7422c311b53c082a598dd533169d72fb26ee8385e6982cc7078c9f7979",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/ImmersiveUI-FABRIC-0.3.3+1.21.1.jar",
       "sha256": "2d6c41126529f45e968813e50ea9a61a6b47c2976a7cd754fb5f5e400afcd582",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/immersive_furniture-fabric-0.5.0+1.21.1.jar",
       "sha256": "35e8e8c5a53fd487e1ff7f7f596e9f82230b766bc86019be4dcc3b0a6106ea7a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/immersive_optimization-fabric-1.21.1-0.3.0.jar",
       "sha256": "031a287a03c00be1b3125616490f154a9241bba1bd58b93ee88d508112df33e7",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/Ixeris-4.6.11+1.21.1-fabric.jar",
       "sha256": "b3bae2aecb5b8fae46040247c9a2c5f5647bcfcc75a2bb039a829b1a0d18c900",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/justzoom_fabric_3.1.0_MC_1.21.1.jar",
       "sha256": "bcbe3cc7602f7f5125fef0e05a03299ff0e513be9c398d94e1e4c1df89dcae60",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
       "sha256": "06e912f99d59bf81c0676f1db936150ad4443d5674f59b3c55604540ba620841",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/krypton-0.2.8.jar.disabled",
       "sha256": "94f195819b24e5da64effdc9da15cdd84836cc75e8ff0fd098bab6bc2f49e3fe",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/Ksyxis-1.4.6.jar",
       "sha256": "e044b1b25227ceb49e3fa592543af602034a0a6a85b57edfeb41668f3bedf111",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
       "sha256": "2f772b6be0efbd7894fb5414a285261c7af301df6ea94596720053ef4722c7bf",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/language-reload-1.7.6+1.21.1.jar",
       "sha256": "6431706e6243897c8b2aa8f4de7180037ee86110a865a5d48ee1a292d604a6af",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/letmedespawn-fabric-1.21.1-1.26.11.1.jar",
       "sha256": "2bf2cfbd8fdf4f9ba61caa66948478864221fc34df62b0bcb0d983d9e5900a1a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/libjf-3.17.5.jar",
       "sha256": "93789892f45d03bec95894ab644f9f909868e84f1a0755a61bdf22ae378629f5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
       "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/mcw-bridges-3.1.2-mc1.21.1fabric.jar",
       "sha256": "0ee00ccd82865e987ca4c0f1a57614c288385b93aa7daac8c81c5eb359934279",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/mcw-doors-1.1.5-mc1.21.1fabric.jar",
       "sha256": "36b12175ad87cefcbde35b187b9a1c5ce9e1af1471edf6c5064ebd1a8c868ef1",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/mcw-furniture-3.4.1-mc1.21.1fabric.jar",
       "sha256": "73d3f1f7b8a78c274919280161eefa36a3486f6b343e27f2bdd055ecf9a1da95",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/mcw-holidays-1.1.2-mc1.21.1fabric.jar",
       "sha256": "ecfd07e3452eefd9aaa49cf9c0cc907031b9b0ee41368ee0c440323702798e1f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/mcw-lights-1.1.5-mc1.21.1fabric.jar",
       "sha256": "a5743a24da303ec6ef259dc3d53e4f0eb2bfccbb3ecc3f223dbeb1714e457f32",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/mcw-mcwfences-1.2.1-mc1.21.1fabric.jar",
       "sha256": "32408564efb67ed8b02023365d19a31e80c859dbfc0e977790eb12e3a6095cba",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/mcw-mcwwindows-2.4.2-mc1.21.1fabric.jar",
       "sha256": "c887517505ec2568839475d625967ea2277f190f238043d1caa3f7562ff8f77d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/mcw-trapdoors-1.1.5-mc1.21.1fabric.jar",
       "sha256": "b32ff007aa60c90a1293d52fd3f58b04e97b3c783034376ce830fd5b7359f001",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/modelfix-1.21-1.6-fabric.jar",
       "sha256": "53a0701f3583e2b794825858d2e4b7613df8b2dd22c277544c4b55f4bd08537a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
       "sha256": "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/modmenu-11.0.5.jar",
       "sha256": "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/moonlight-1.21.1-3.9.3-fabric.jar",
       "sha256": "8c880ad355b9fc84381fb750875c52d8b888b9919be703aaa56d3febffb9cdf7",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/moreculling-fabric-1.21.1-1.0.11.jar",
       "sha256": "a011424fffad3780b7f7480697f8c81aa513a7622d202ea95d852de3efdb06bc",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/notenoughanimations-fabric-1.12.7-mc1.21.1.jar",
       "sha256": "bb80a203642110f110188cca5de0700a04c9004238b58594f3b43394283180c5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/obscure_tooltips-fabric-1.21.1-4.2.5.jar",
       "sha256": "48670c1507e100744cc22b7b02eaac154de5288dbed21375b3d2ff2635ee45f9",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/OctoLib-FABRIC-0.6.3.3+1.21.jar",
       "sha256": "5e2a27c5d0a038096cf2c6a4efaf3e206b45b58701eb7c616663040ab1cfcc43",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/paginatedadvancements-2.5.1.jar",
       "sha256": "776d8006401781bc036199acc9ba80f7dce6c3bcebbbfa260a774add750c4d2d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/Palladium-1.21-1.21.2-1.1.7.3p.jar.disabled",
       "sha256": "6e314bc394f2a8378449598e3d35aaf224b7c0d2f303cbfd8a867949af4938c0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/papi-fabric-1.21.1-1.3.0.jar",
       "sha256": "8566e8662fb14be6daa95f14df582a5d9e7736bbe15855a7ab0ebd6fde38d9af",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/particle_core-0.3.3+1.21.jar",
       "sha256": "e7cfef3eb16d5b73c00915a5f2b820d66555c23d13e0636125d7b07384a443e4",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/Pehkui-3.8.3+1.14.4-1.21.jar",
       "sha256": "3129e6fd47062007c815eebd1bd6739a8ecceacf5de2f74b22cce0b75fada75b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/PickUpNotifier-v21.1.1-1.21.1-Fabric.jar",
       "sha256": "9be5ee5fabcf249f59518599c9d0dcd3f748a3e07a1ac553cd53146e17364c01",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/plasmovoice-fabric-1.21.1-2.2.0.jar",
       "sha256": "4fea8c935cd82226b976bb43c5f79931cc9bd9128e77f49e1a046f7be1161847",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/Platform-fabric-1.21.1-1.4.2.jar",
       "sha256": "77dbfbdb7cbb661f5187f7941f4ffc9657daf8676e252996b7980650aaf5100a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/polymorph-fabric-1.2.0+1.21.1.jar",
       "sha256": "2af208a84aa27333210dc5a5a8fee06826be8688589d0dcadaa7904c5e6f88dd",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/polytone-1.21-5.3.8-fabric.jar",
       "sha256": "4ea58d550d34359a328a5e2d0547e70eddc17862e9ed0dec7cbf528a9c9470d4",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/prickle-fabric-1.21.1-21.1.11.jar",
       "sha256": "d6d639078aecb72770f287d8253e4634114e2536ac9a2ad6ec5f442eb27dd07f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/Prism-1.21.1-fabric-1.0.11.jar",
       "sha256": "244504f9730a6581e674b4e40ed399c5b08aa240a24aec49147338024eccbad7",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
       "sha256": "1a2a15f46bff3585ed2be60fb2bf46ff547187d8d5cc6c8f51fa4322802188ab",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/pv-addon-better-mute-1.0.0.jar",
       "sha256": "68cc93fcc24de6c61bffc5e4c4984d293f0947ffb2d8b3c8ca9c2c6600b0a04a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/pv-addon-broadcast-1.1.1.jar",
       "sha256": "9f5973d8439466bde4a488345fc324b655b9ec507144aeae85c0bdaefb31e3b6",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/pv-addon-lavaplayer-lib-1.2.3.jar",
       "sha256": "d986355c3f74a884e50ece5ee76f089d7c8af9d7ec1e8230b4cf2b85cb909b9c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/pv-addon-priority-1.1.0.jar",
       "sha256": "38bde5ea87172659e6dc246fd266ec593cca20c3033791e96a624cf818147c6f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/pv-addon-sculk-1.1.0.jar",
       "sha256": "6e3c195c976be29d20e37ea3e8dcb489342c813e84e9c3561b39cfe0a543228f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/pv-addon-spectator-1.1.0.jar",
       "sha256": "64703efc3e8521a915fd1e840e522852f15aaccacaf202fc77c7c0229c646fda",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/pv-addon-whisper-1.1.0.jar",
       "sha256": "02c8a6fe440da237a04ba1bb48c61b0b364650f76f358d00be778c45951b6002",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/pv-voice-changer-1.8.0-fabric-1.21.jar",
       "sha256": "200ff9ccc8a5aa6d3a752ab68cba04777584a138c96a30f009724e8bb6321e5a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/pv-volume-booster-1.1.0-fabric.jar",
       "sha256": "cd4ea1c5597cbdc71e1632afcee790c3c51ee9bcfc51148e78e7b67cd629057d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/redirected-2.0.0+1.21.1-fabric.jar",
       "sha256": "ad708f180e092512b3f72325d3c789ef3b6b341e0b83bab152e89853d7058c4e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/reeses-sodium-options-fabric-2.2.8+mc1.21.1.jar",
       "sha256": "ad2590edc79f05453f6f13c52d1cba5287ec68c19fe28e183b7f2212f7b1326d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/resourcefullib-fabric-1.21-3.0.12.jar",
       "sha256": "93064c5aff85bf5e6385470f311fd1c7de172f58b02fefb1d2920db76f8cd8b5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/ScalableLux-fabric-0.3.0-alpha.0.7-all.jar",
       "sha256": "3103bd0275fbd9afc58129c1b61ecd81de88612d7f587f247d2b41126fc1a703",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/ShieldFixes-2.1.0+1.21-1.21.1.jar",
       "sha256": "3c65573625892fb0bc4ea688fd9e294854ca92f586be411034b69f5752794904",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/smoothswapping-0.9.3.2-1.21.1-fabric.jar",
       "sha256": "176409f09b8efbd22fe6e4ccaf4e623134c8b34aef9a0c780cc52f79247be3c6",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/sodium-extra-fabric-0.9.7+mc1.21.1.jar",
       "sha256": "384d2f6daa57aa3734c8e14c00705a437582ff043d44fe07c0769f1584ec2514",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
       "sha256": "242208ce6717cc0e1a6b5ea0b920d5db8f44daeefa5b6983b7db2b5905a803f9",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/sodium-shadowy-path-blocks-fabric-4.1.0.jar.disabled",
       "sha256": "7b08ffad44fb26e45397fdd414faf76a4e8eabb0a30afd85a89613e0b1d6999e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/sodium_options_api-2.0.0+1.21.1-fabric.jar",
       "sha256": "f0245bde216530950c03f2b66852c7723fb205a2491d0c7ce8da925e5b3005be",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/sodium_options_mod_compat-2.0.0+1.21.1-fabric.jar",
       "sha256": "52c3fec9bd19e4de32d1c6507e818b1ee40602a14d8d48e817fbe9657b3feaf8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/Stfu-2.9.1-1.21.1.jar.disabled",
       "sha256": "8c9306429c1a37fd02e4c26692656880891e248e0e7e48ea0cf64720c7e7ffe5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/svvideo-1.0.3.jar.disabled",
       "sha256": "0476cd3f2e271d913703164e3b6395d0cfc48285362ffbfd448746b3e2ea976d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/threadtweak-fabric-0.1.5+mc1.21.1.jar.disabled",
       "sha256": "d5c0b0f5014b2ab729b820ad17acab7ce7f51b6dd72a5655839b31f6a2394682",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/ToadLib-1.4.3-1.21-1.21.1.jar",
       "sha256": "923990a5e14f0514048b7cf2b3e891febaa789576197c3dd93428730c0d77ca8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/TooManyPlayers-1.21-1.1.5.jar",
       "sha256": "4788c1dee9c02f4e789bc580fee03fdff901712a7708dec22dd1bcec940bf23a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/tt20-0.9.3+mc1.21.1-fabric.jar",
       "sha256": "91d50d20fae134914296de4474460c48b0449fe862354be5c8c3b0d50bfc2f30",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/txnilib-2.0.0+1.21.1-fabric.jar",
       "sha256": "8eb1564c3242cf6b75cb504359410b19a8dd70e7a00992a223fb8b33b8069d3f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/VanillaBackport-fabric-1.21.1-1.2.2.jar",
       "sha256": "e0f73c72ac1ce16bcde2bd7351fb45c7087e9d48797426c3bed842e5e3e73f70",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/vmp-fabric-mc1.21.1-0.2.0+beta.7.172-all.jar",
       "sha256": "97a35a4388b1e7cd5325983b1e3f5f72fe7460367ef5755ae9fc9785c2930803",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/WalksyLib-2.0.8+1.21-1.21.1.jar",
       "sha256": "8f04292d6f69f39455190a7fa182cfd8dae764c483fbf855636eb76c1bf5479e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/waterframes-FABRIC-mc1.21.1-v2.1.22.jar",
       "sha256": "7c6a79c48132f74543784dc325895ac8061fe4ff0a8712a08ec8c36516f97844",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/watermedia-2.1.37.jar",
       "sha256": "cdd8e1b50e4dee0892c5ed02724cea6b1a74d2b718c7e974c9cfc0efa8c10389",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/watermedia_binaries-3.0.4.jar.disabled",
       "sha256": "f25d3f4021489e49bbd3adc949afcca429f5d1e236834328166fabf75db3c2e3",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/watermedia_youtube_plugin-2.1.2.jar",
       "sha256": "95c2841103b4d1e0c222f29b49d9500c0d5306772aa18c6eb11925be6ff7507e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/waveycapes-fabric-1.11.3-mc1.21.1.jar",
       "sha256": "e4f1c5c46e50d30dcf0d30685545e320012c20860a00abc557b82720a646e3e2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
-      "path": "mods/wintertales-0.6.0.jar",
-      "sha256": "f14a34886f6b063fab2fe36e77c5921cc80bbcc9297831b6e4968b328cf42337",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "path": "mods/wintertales-pruebas-0.6.0.jar",
+      "sha256": "6ff27e52c7f10c0123fb71ce76abe1e02a3a4c804d17d5e43370e0b52f7136af",
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
       "sha256": "3e8211e02681f8bc17e1a066b3fcffddfa969cff03f48a5400016f587ba5f8f2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/xercapaint-1.21.1-2.0.1.jar",
       "sha256": "36a9231eaf894d27462ab040855385496b9fd529cf935df8082659a69712df90",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
       "sha256": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "mods/zfastnoise-1.0.14+1.21.jar.disabled",
       "sha256": "167b1b7af8c32c1dde28fed5b31ccb5a77e73817a2eff0f971c639c90b721314",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/aaa_particles-client.toml",
       "sha256": "d6971f9b2cce72a341abe5c586f0c04a160a75a8dc67f4c68e2a6c061fe83061",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/aaa_particles_world-client.toml",
       "sha256": "4461c0e8ef451f9600272d527f95418f9fd841b4438289a0c5a39b42bc8e3b4c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/achiopt-common-1.toml.bak",
       "sha256": "822b5e7e83037047f7724ba65c6291bb29011765de5b81f45b65cfb93b96c04c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/achiopt-common-2.toml.bak",
       "sha256": "e9247671f56b0e448914785063aef58cc1277f7a4b7b084334e06117efd8cd67",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/achiopt-common-3.toml.bak",
       "sha256": "822b5e7e83037047f7724ba65c6291bb29011765de5b81f45b65cfb93b96c04c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/achiopt-common-4.toml.bak",
       "sha256": "e9247671f56b0e448914785063aef58cc1277f7a4b7b084334e06117efd8cd67",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/achiopt-common.toml",
       "sha256": "e9247671f56b0e448914785063aef58cc1277f7a4b7b084334e06117efd8cd67",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/advancementplaques.toml",
       "sha256": "bfc3eae162bd8b3056a3adf5d67b639198c657b7c4782ed0aa522e89ff5d03f4",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/almanac/almanac.json5",
       "sha256": "74f858bad679e77d95b71631286b01564f116c65da8b2e1ab889099f03cae0d7",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/almanac/colors.json5",
       "sha256": "872fe00296b85fff55abf7c6d99caa08102feeae78e561e13d1c44a3108e3a2b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/almanac-nbtFix.json5.migrated",
       "sha256": "c5c31e999c8252566f58c4d36b716a9fb674cd88021b3ffe9996c7e77d2b4c44",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/appleskin.json5",
       "sha256": "ae87f2d1b38dfd4b1e0767dfeb539261deaaf4fd2eb73692afcbaac7147855b9",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/async.toml",
       "sha256": "0724139777a7a499a111d11ae1cc0cdd2928da7324083e49cea8ee11ca62fb3c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/asyncparticles/asyncparticles-mixin.properties",
       "sha256": "6b36a8aeb7b33381303ccf901d1f9e1d7c94f7ad599ced3a88b54ebffb52276a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/asyncparticles/asyncparticles.json",
       "sha256": "78e261ded2a3439751b8f942ff3743d0bdb529862e1110f6619ee31cf9794034",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/air_drag_modifier.json",
       "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/bounciness.json",
       "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/friction_modifier.json",
       "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.armor.json",
       "sha256": "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.armor_toughness.json",
       "sha256": "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.attack_damage.json",
       "sha256": "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.attack_knockback.json",
       "sha256": "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.attack_speed.json",
       "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.burning_time.json",
       "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.explosion_knockback_resistance.json",
       "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.fall_damage_multiplier.json",
       "sha256": "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.flying_speed.json",
       "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.follow_range.json",
       "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.gravity.json",
       "sha256": "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.jump_strength.json",
       "sha256": "220b18479d9b6497fc95e3b2ffcca5014d93eca33153fab8f343151c9a553bde",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.knockback_resistance.json",
       "sha256": "2dc48adc1768ab6f1ddf3f5d7526f6ff6a83e8409f98b64fc998f1c9ad34c94b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.luck.json",
       "sha256": "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.max_absorption.json",
       "sha256": "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.max_health.json",
       "sha256": "9d0ae1c8fda340e80aac17df9999ec1e9c7396a2327f63a40ea8006991201305",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.movement_efficiency.json",
       "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.movement_speed.json",
       "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.oxygen_bonus.json",
       "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.safe_fall_distance.json",
       "sha256": "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.scale.json",
       "sha256": "0e28210686e7f216d46ba0fee2508c263c7c39e26fb6d8380404789d3185e73a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.step_height.json",
       "sha256": "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/generic.water_movement_efficiency.json",
       "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/player.block_break_speed.json",
       "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/player.block_interaction_range.json",
       "sha256": "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/player.entity_interaction_range.json",
       "sha256": "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/player.mining_efficiency.json",
       "sha256": "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/player.sneaking_speed.json",
       "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/player.submerged_mining_speed.json",
       "sha256": "f874427dd6754eff702ef41fd35649493094ddd0c79e01623a2cc9ccfe8ce8d7",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/player.sweeping_damage_ratio.json",
       "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/waypoint_receive_range.json",
       "sha256": "2d8ef79ff6cbf914b4080e290dafd2bcddd8f497cebc08502f657350035ae323",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/waypoint_transmit_range.json",
       "sha256": "2d8ef79ff6cbf914b4080e290dafd2bcddd8f497cebc08502f657350035ae323",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/minecraft/zombie.spawn_reinforcements.json",
       "sha256": "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/attributefix/wintertales/bubble_emission.json",
       "sha256": "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/axiom/.axiom.json.backup",
       "sha256": "0c5f8202a210d2cb38ccff701d8d5f15caba8ee685912a43c67d7447e8bb2096",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/axiom/axiom.json",
       "sha256": "0c5f8202a210d2cb38ccff701d8d5f15caba8ee685912a43c67d7447e8bb2096",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/axiom/imgui.ini",
       "sha256": "3ee9ff14d34863fc08d6a21ba59c285e0509075e6717fcb837ad58f17a48e340",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/axiom/translations.zip",
       "sha256": "67e74388356d1c6133686d28ce5aad6922245495d6d7d64946137d43b818a4e2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/badoptimizations.txt",
       "sha256": "cae5ba66971b2f61e0b523c5aeb8b8d4fa806f0bea8a1709860e4fea94426ac9",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/capes.json5",
       "sha256": "efbd5f50057f223cdef6814febffb7038367fbadc9174a8524c560eea20fd1df",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/cardinal-components-api.properties",
       "sha256": "8d3ae8c9240fc60475fbb98a87b7e2e0874703b173a449fb346fb0857ada7bba",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/chatanimation.json",
       "sha256": "b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/client.toml",
       "sha256": "319ab349738524938d689e29c1d6ad4634a2dce2b1e876d35944b724de172d2c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/conditionalvideos.json",
       "sha256": "350e1f4f0f3e7aa270b87b47442ea5b712abda22cbabdeb1dfb6d8649a417e50",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/cpm.json",
       "sha256": "88f6980a5e327e76e5edb50ec728d59069826dec3a30f8ed4cc84b725040d069",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/creativecore-client.json",
       "sha256": "acb6c8c1394d4d6f2d0c98d5c314c5ef8ad34b8a76f0a420fc596733bcbc51ac",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/creativecore.json",
       "sha256": "5f08d0878d7f89c6b4c947a49dce368d7738255d44fecf9aad59ec6ae8a4fcef",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/cubes-without-borders.json",
       "sha256": "22f09a190a468b2dd4725208e56eca21e1fe1dfdd905330a3a796d52e631ee95",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/customlights/objects.json",
       "sha256": "798938219e9fb90e1707b0ad45e6198051d9bfdfbaaae6018d2ab4deb4fcb23c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/customlights/worlds/sp_claude_prueba.json",
       "sha256": "7f3412e3c86f3e0a09998f346f0d37c21217eac3400d51585de56527e7c37f79",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/customlights/worlds/sp_hola.json",
       "sha256": "f1301b7c22747dacc4116ca54bbe2a19e7b9fdbb28809081a7802fce29016ed4",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/customlights/worlds/sp_winter_tales_prueba_5.json",
       "sha256": "e7533dc17e58b52c5ae4d0d3f6da4e7fa36fd5921a51433eb751d5f4197fd965",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/customskyboxes.json",
       "sha256": "55e46d883a284afa13bf943a14edf20561a650b4112858299443688703892105",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Claude_Prueba.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_HOLA.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Prueba_Biomas.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Prueba_Cambios_2.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Prueba_Rey_Helado.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Prueba_VBE.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_replay.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Pruebas.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Pruebas__spawn_y_aldeas_.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_prueba_de_mundo_1.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Wintertales_Prueba_Mundo_2.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Prueba_Mundo_3.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Prueba_Mundo_4.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Prueba_Mundo_5.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Spawn_2.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Spawn_3.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Spawn_4.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Spawn_5.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Spawn_6.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Spawn_7.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Spawn_8.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Spawn_9.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WinterTales_Spawn_Nuevo.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Winter_Tales_prueba_1.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Winter_Tales_Prueba_3.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Winter_Tales_prueba_4.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Winter_Tales_prueba_4_5.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Winter_Tales_prueba_4_6.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Winter_Tales_prueba_4_7.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Winter_Tales_prueba_5.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_Winter_Tale_prueba_2.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/custom_waypoints/worlds/singleplayer_WT_Prueba_Modelos.json",
       "sha256": "4dfdcc843aba69689986f6a1ad93311e64e7290c48af8342ee31c7b6b9b28019",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/cwb.json",
       "sha256": "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/dungeonconfig/dungeonconfig.json5",
       "sha256": "5df33a55d688eb2dea2e918cd698ccbbd84fc9993bb9f74849bac5482e7c1595",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/dustydecorations-client.toml",
       "sha256": "afa9239cb398ea84156cff797a94179cdd0f7bffe688b371bd2ec74d67bf39b8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/dynamic_fps.json",
       "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/enhanced_bes.properties",
       "sha256": "477f0fdb4e37333542e5d78a0611de41e61dee496ee39da6056643f106c9fd16",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/enhanced_bes.properties.bak",
       "sha256": "a826a29ef783098ae97168adee5b8bbb2092fe2545bd0f64700c2e6adf90e327",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/entity-view-distance.json",
       "sha256": "794d204bd0f2d682eafd5e086e777aa1277370a9b9b229ee006b30d737472cb4",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/entityculling.json",
       "sha256": "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/entity_model_features.json",
       "sha256": "26f7d8c8711c243656b15279f6e2d2694199356d8b8296b02584cab688f530a1",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/entity_texture_features.json",
       "sha256": "bd66edf9d1a72cd717bbe9b17b41ffd16963b089493e5ddae3d3ad69153105ba",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/etf_warnings.json",
       "sha256": "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/explosiveenhancement.json",
       "sha256": "91299501c49e2b907439a77189e031842b24c313aca4ac3fc301c34b63e4ae33",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/fabric/indigo-renderer.properties",
       "sha256": "c1401989aa2423f44935e9a01409d954c6718d1622c8be0c0337d5206c6eb0b7",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/fallingleaves.json",
       "sha256": "11b70ff7fdd75c25ec0386e99e6d4ddf598da93fa8daec1f5035c411bbcddd50",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/fancytoasts/general.json",
       "sha256": "267cd5153fecd073d0777ed2a8aae3e8703a084262d3a09781f026d15b3c0d02",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/fancytoasts/toast.json",
       "sha256": "ffd770dbe37acf49f080f2715e2ea11475afdcb5437127a50176fa966c9375f5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/fancytoasts/toast_filtering.json",
       "sha256": "9ca725f65ebbcb0fd65aefa5e52a221986ef4e19cac0ee912481c4cf2152a038",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/fastquit.toml",
       "sha256": "e85f39867513fe26179ba3cf7a00d343e9642ceaa96e7ea3cde6a1c3aa69dd4e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/ferritecore.mixin.properties",
       "sha256": "bdd54ad580fc678a117e4f559daaed5ebbe0dde176127ddb95dd2d5e5b4e4818",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/flashback/.flashback.json.backup",
       "sha256": "d0fa02a6a26baeab9b4bb3ba70d602a2058c3ef13270cae5d45e4da8f6265559",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/flashback/flashback.json",
       "sha256": "d0fa02a6a26baeab9b4bb3ba70d602a2058c3ef13270cae5d45e4da8f6265559",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/flashback/imgui.ini",
       "sha256": "e1b8142ca646ede911001ea52282bc15c7a0871899d9e138441b206447151cbe",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/forgeconfigapiport.toml",
       "sha256": "40dbe5b348f89b8ded62bcdfe32807ffc3e78fa8e0f81607a739580019fe5450",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/fport1social/client.json",
       "sha256": "bb10785162bdb6ed3fa2c2bd642a6baf4cf5e8d70f9a7e2a4a79601ef41bacfe",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/fport1social/common.json",
       "sha256": "9aaa625af646e87c5341d306763059fd3f3f9423a5497dbd4733e418f6d06bc9",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/fzzy_config/keybinds.toml",
       "sha256": "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/gnetum.json",
       "sha256": "8944bf6eef4ab3ee902ecee2fd894d17c558807ffe1f526507be7f4189a18a29",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/gpu_booster_config.json",
       "sha256": "855db62409aef8a7f97ac7632f33141acda71230064bb9271dc263a4fdeffa1b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/highlighter.toml",
       "sha256": "1d0ca575f3f59697b4d0103b85ca5884217458fb7ab9a3023c9daa7ed0e3d9e7",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/immediatelyfast.json",
       "sha256": "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/immersive-hotbar.json5",
       "sha256": "e4c3ad4ce3123a56fc729e5a68c5a640adc6bb0fd275b8042fcea34d05af3f14",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/immersiveui.yaml",
       "sha256": "2abb8702e36e2745284cb4337508d9e2305ff7bf1d6eebe23bf05de75b3acff6",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/immersive_furniture.json",
       "sha256": "cbfd19e63cb5a29d15329d5d5271d1ebe7184a6aa0a3944fb63017ebb4d9f733",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/immersive_optimization.json",
       "sha256": "dcfe12b3732af8152aa0831775095a4abc3bf2171ad66ce2dd071191413775a8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/decorative_blocks/atlas.png",
       "sha256": "40ff0c20cdd357aa05e7a36d70660c1dcf3851ac77d9287c57ff1bdef1022dc2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/decorative_blocks/regions.txt",
       "sha256": "4fc7d454be213b02236c8ce081a328e12e5ea710037563f80fc56dfc58191f88",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/decorative_blocks/spawn_areas.cached",
       "sha256": "820d8319e77d697c1871a4658382076e6488fb93618fb8a0c078887d064a21b3",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/dustydecorations/atlas.png",
       "sha256": "3a0aaef81fe6246ba86f1b48c448493acac9533710d19d5c4390918c6b1e84e1",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/dustydecorations/regions.txt",
       "sha256": "3eb8497c7be9c3154dd48de556557fc965aeb4caebc54e422edd1c70186e5d41",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/dustydecorations/spawn_areas.cached",
       "sha256": "cf87f1506e1b0fe9f236e6a0f601b3166d1848d44eb0bcfd774fd96501100ea2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/handcrafted/atlas.png",
       "sha256": "ad909e4c5f7acd50a276fc854f62cd73eeb527b50d0ae4582c137e4b554d6ff1",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/handcrafted/regions.txt",
       "sha256": "9e3f7862bddeed8401d4376a21e444b01651021b72f1d74201b868d105650efa",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/handcrafted/spawn_areas.cached",
       "sha256": "8c7d3d8e3db510a84a5ce97dfe422cff43326eb164bd3fc1877ac165583dc564",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/immersive_furniture/atlas.png",
       "sha256": "fe34d89d4f4811c2e59ba3245213eab1a1749902ec8b3d20debc594660ab4c50",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/immersive_furniture/regions.txt",
       "sha256": "0f14287969b4b4aa17e8f8c08c6c807fea6e470303b8cbd789bd348908b64d5d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/immersive_furniture/spawn_areas.cached",
       "sha256": "381f9caf76901f9e9c57c1ad0e5b216ba293aafef951eeb721bf75ae908c5f51",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwbridges/atlas.png",
       "sha256": "006b0c3a92cc4a286dc46d14bf167dfcb24d50fb4db0c8dd876904c233649dd3",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwbridges/regions.txt",
       "sha256": "1ac3c4960e3bf3de49d4103e91ab1c0b4342f76889d90a46cd7a72179d3e0f40",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwbridges/spawn_areas.cached",
       "sha256": "4d57763a8d2686db283fcda271a27324710ae1ac423ea3d34b2da4f6b3803900",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwdoors/atlas.png",
       "sha256": "974711e66c3aa334920b888effebf16937e29fa55b5d6d7e445256f976f19a22",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwdoors/regions.txt",
       "sha256": "7c6e96cdbc15d33bbd9cd9ecad111e939299dc50720a2c536ca0bb981b99a3d6",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwdoors/spawn_areas.cached",
       "sha256": "2dacde66dbb960055c4066512a9c87f14dd8f99d7fed575cd05477bd0231b7b0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwfences/atlas.png",
       "sha256": "1efee34305588913d8b20b2ae74d920966c6e8262df28aa9333433fc19aeec56",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwfences/regions.txt",
       "sha256": "c3e27eae531613c7044ee8c8c3f2db1ad57a7bd2dceeb1e171296d9fbce62f04",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwfences/spawn_areas.cached",
       "sha256": "6375c45673f3f435543917abff4dfe7b36cac8e75085468a144dd027a0ef846b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwfurnitures/atlas.png",
       "sha256": "91628edb1c7211430d6b6349245b2e2e743cc7cf16a99366b2994240c7e76ada",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwfurnitures/regions.txt",
       "sha256": "2113ef3555f9348d0a42570a2ce49f1728f6cf5e56d3de35b843cff5a38ab2ee",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwfurnitures/spawn_areas.cached",
       "sha256": "621a671c578465f7009a281e2c46baa69f1d24b2b7fa530a8100e15674dc8bfa",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwholidays/atlas.png",
       "sha256": "268b3a54c56876f27de52f8730920ad52f839892d11e5ff596836adac1282ca1",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwholidays/regions.txt",
       "sha256": "887cdab8fab2f8c2f77b1feabdd6ffab2e564b799809b6b3584b608654903387",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwholidays/spawn_areas.cached",
       "sha256": "ac2c1a4da0f8f055c68646559b1e1b27b1f3ca35b3b13386fd26f1e77ecccdd6",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwlights/atlas.png",
       "sha256": "938514fed7ce38bed13621d587463284e581faa4d3572507797763e4e625018e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwlights/regions.txt",
       "sha256": "67c629a0f159d12d1a5e7dd044e20298810fbf43b205ab5ab095f9daaaf9300e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwlights/spawn_areas.cached",
       "sha256": "a1f98a69a56514ea7974359c8c09e3bb9907b0d13f82ba12b7f05882191f6b03",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwtrpdoors/atlas.png",
       "sha256": "9e88b59f9a308107b06952a4e43a0769e94ec7adc046daf304b8108c8f707d30",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwtrpdoors/regions.txt",
       "sha256": "195eaf9d38d6cd6b678fb323b21f44752f0f080e60bd60b7bd34f71f14913dd9",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwtrpdoors/spawn_areas.cached",
       "sha256": "db36093a0bd8d7ecbfbe81e9c2cf51ae405ec4be719533783ccd6200c7b09d6f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwwindows/atlas.png",
       "sha256": "321b86b8a08694a3dc621018641561f4d048c1a043ddebd9acff88ea11c949f6",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwwindows/regions.txt",
       "sha256": "4c6bec4c62ed65ecd18b63e9b6c2d77bde931dfa9ac49ea389095a49f92709a0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/mcwwindows/spawn_areas.cached",
       "sha256": "b968339604dec6fbf7c907fdcaad5867d475d6e332d0740b64fd7bb5f9b31f9e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/moonlight/atlas.png",
       "sha256": "e4e59573377e7c89cb6fb4edbd3914ad39b175a1b691f780a752da4417a1a4ac",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/moonlight/regions.txt",
       "sha256": "e74cd423849ab5586ef9df4651b1fd11f254053e191b4c0ddb32d6bf5f948cbc",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/moonlight/spawn_areas.cached",
       "sha256": "615e47239c8c87f8e072deddd8886061ed8c1dad72e2e082c9333266316827c0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/waterframes/atlas.png",
       "sha256": "07c013b205e2e0c17cddebf346c88815aecac65de1bf71999b205fc3a1fea46a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/waterframes/regions.txt",
       "sha256": "6de71be69e44d6c77179d9812bed5f3a18e727e6854de79878718ea2891c6fa9",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/waterframes/spawn_areas.cached",
       "sha256": "5e0baaf86d22d6aceeebe3777249877a1b26a5dc4143f573bb32d67431405de5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/wintertales/atlas.png",
       "sha256": "aa618d1f96b0713bd1337a7422444f9b86984e8d835e64c43f8d8418fabb0360",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/wintertales/regions.txt",
       "sha256": "ab9fabf6e93ce611045f9f24211e42e0e666997a4948ef77d7a28212c1ebe5fa",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/wintertales/spawn_areas.cached",
       "sha256": "144dd8162c40c3a7d7c1dbfd01fe95410f59b146ecfe5538d96f4344f7e7bbed",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/xercapaint/atlas.png",
       "sha256": "81096250136673e37af8b6c45cda200bfc47c6f4d9ca6a884f4089398d3f1c1c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/xercapaint/regions.txt",
       "sha256": "715e71148622bc920bb30227875476eeae478dd06d4f5dcf9f08d3e95196ae44",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory-particles/cache/xercapaint/spawn_areas.cached",
       "sha256": "c1a2a8251c1417b1fb397a945eb5a791b94440e486ba324ee4a574330d1840b2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/inventory_particles.json5",
       "sha256": "fbd08cbb8fbc7606ccbec8ab7e084678ee433051c5329dad365a50cc0ba506c3",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/itemborders.toml",
       "sha256": "530b8b818fb7efbe0ed8fbc8dbaaa0861c75853d99368bf07ed7a490a6cbf1d0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/ixeris.toml",
       "sha256": "c02ede146ae967651ceafba4301bb814674e66ffcfdd078ab14ba251418a0434",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/justzoom/config.json",
       "sha256": "61c0e70085701eaba77235de4401a439d21488fe3c3cdb01eb5239d4813f0427",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/justzoom/config.txt",
       "sha256": "c5352bbd0d741bd49e91907a249aa8e779a8bafe9f5db3bb621020bdd3fdf272",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/konkrete/locals/de_de.local",
       "sha256": "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/konkrete/locals/en_us.local",
       "sha256": "fdf1864fd049b3f1b9af1f8db6c5125a627be7d06a451c778da3329843d3c39a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/konkrete/locals/pl_pl.local",
       "sha256": "d38a7776e362e4de6082078d803c1c9358d9d40526edfe4bdfd29c552aef76d8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/konkrete/locals/pt_br.local",
       "sha256": "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/lambdynlights.toml",
       "sha256": "fba40b5d7a8e9314509e0d3a1df55a54823fc34032ce9288b47adcccd6a96fa6",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/languagereload.json",
       "sha256": "a77950138e62eae829be375cdea010626527702df92ddee1f32e06a03a1b6a4a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/letmedespawn/colors.json5",
       "sha256": "872fe00296b85fff55abf7c6d99caa08102feeae78e561e13d1c44a3108e3a2b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/letmedespawn/letmedespawn.json5",
       "sha256": "1334df0a2e9c4e4d0938b3eb19c1a0fa2d29d8090838797259de0865d3bbec88",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/letmedespawn.json.migrated",
       "sha256": "6af411644e22ede34383135509cb96b2a636d8ed45494b28976514a95537105e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/libgui.json5",
       "sha256": "6814fc05aa8d6664712b056cfd6cb51cb4bafeabe3f274b9cf5e19e27eff406d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/libjf-config-core-v2.json5",
       "sha256": "fd865b43fb98266a3e8cb90ed6cdf2c18ed5f488e17f6844c051802cdc719e6c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/libjf-translate-v1.json5",
       "sha256": "ee06e87a5b40f4449f452c73c1cbe005101bd8361ef78dd0469371e7e168217f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/libjf-web-v1.json5",
       "sha256": "06883736befae7ae815f5eeb18d62cc230d91554946e5b8268991db1ad3528f2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/lithium.properties",
       "sha256": "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/midnightlib.json",
       "sha256": "9bcdd9f5ae6c9fecc3a0dfee7507bf17c56702f14e40db9cdde90148f1d3b387",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/modelfix-client.json",
       "sha256": "b55936928438ab49ebc8086579cd2218faf14d777fd15ec6eee895dbcadb667d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/modernfix-mixins.properties",
       "sha256": "5d638483a8b6ce35fcba87578edc963515b6d9d4aa3fa53191e43b9dfd2eabe5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/modmenu.json",
       "sha256": "16d20c40cc6c114faff5493b561873fe160a65047720bc19fb3a3dd64aa67f3b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/moonlight-client.json",
       "sha256": "2e1fc3c9057e5279957ddae39140390c809fe1eef6c3c1585901ccbbaaad865b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/moonlight-common.json",
       "sha256": "66b4381d7d2230f64c12f3a7109aa50e6a60af7974e52d0a546797bcd3efbfc8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/moreculling.toml",
       "sha256": "db63bd41fae1b92828f13b34b93215549ca167ccf44a4c09d050fe559fa203a5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/notenoughanimations.json",
       "sha256": "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/obscuria/obscure_tooltips-client-1.toml.bak",
       "sha256": "d89e6e8b8a23572ad2ef4495979aa86b7e41a7496965dcd47774d406cbec2f46",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/obscuria/obscure_tooltips-client.toml",
       "sha256": "5d852c25ca18cff5899b626be210576f24ed7fa1dc7f79a8231f7e476079481a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/PaginatedAdvancements.json5",
       "sha256": "aae9a76d9fd0fe99cc1fc4108b1f00707d72e856737a5a7fa104c11af6b2a66f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/palladium_config.json",
       "sha256": "2a684a94edfbf66dba7e45b1b80d7a098edaabd710ae9efcb4129ea563026c30",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/papi.toml",
       "sha256": "260ed920da65aed0bedea963eb71105c3744470f04e774306f9d9ff5f35e18b0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/particle_core_config.toml",
       "sha256": "9f78cd6740c669aceea023504efd2e600168af4bb41c2f0b12caa9988384b609",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/particle_core_disabled_optimizations_v2.json",
       "sha256": "b7bc203723d72ea4be656397987c2994ead752d99677f003a8d2fd077f4a2e2a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pehkui/config.json",
       "sha256": "d5fd720a54dec7c1755cc44646e860f95aff7893f540a4abadef6b81fa8ae4d3",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pickupnotifier/pickupnotifier-client.toml",
       "sha256": "079be54b7b6059b2864b3ed140dc1e20219589f6afba32dc4ff203c981ea6a4e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pickupnotifier/pickupnotifier-server.toml",
       "sha256": "366e4ecc436776ae1031107b235a524a040e75c276de3531d7298351fdd0c8c5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/cs_cz.json",
       "sha256": "a116a3da53760f0e5a9e3f71af713a772060f6db1f5c1dad5cdd514b452606f8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/de_de.json",
       "sha256": "ed06be7a8e5984226ed70f4da103765abc7bf5739e2a015fc3f6014489363338",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/es_es.json",
       "sha256": "cf86df5c33b0455a258d26efbfbaa3ba1f2b83a8cfe8280a252c2542aff4d381",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/fr_fr.json",
       "sha256": "477849bb7bb9efd211497cab405d49e38aff17eb23ee56a98317212bee5c5522",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/he_il.json",
       "sha256": "f68f084e4eb95aedfb200cfd08ab75f8c073fbe8e11117e94c976aee379711fa",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/ja_jp.json",
       "sha256": "44e5235b1183cd64427f399db9ddb615e4517b528650e945f2e7c273f2943cb8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/ko_kr.json",
       "sha256": "6b99d63c4e87f95d586c121ae6e4038e779c4f4dffb165c7baf4ba911c5dc110",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/pl_pl.json",
       "sha256": "7c3a6c399e18d6997de04ee43047161347bffc55d153892ca23c0be710f4194a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/pt_br.json",
       "sha256": "3d1cf00846f6d74e52ddc73290da840082fb54c174c886b9c073461438b16db5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/ru_ru.json",
       "sha256": "224411031a2f77f278b58a6217f49779d9ca8d28babe0ba79ce3e1d8c2ffd62c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/sr_sp.json",
       "sha256": "86acbff386195b468f2043d68ba508a797202f2896998897d9c0400af5ddcff0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/timestamp",
       "sha256": "e364c01e9ba202b7b32bf0316f9cd973e828ce03474a629f98d2669739f5a4f3",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/tr_tr.json",
       "sha256": "12f770ad55b30a18541fe89e2a31868e7dbf88f962efca673ba4a8b6202a511f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/tt_ru.json",
       "sha256": "9ad9cefd31326e078ba9cdbc0c271868cb3f2dd6c5e18421869ca26ed90b0524",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/uk_ua.json",
       "sha256": "35741ed5128acc1fda5d6f6e565c22f6ad3c1ad847a5ceade551b8d5946a8e41",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/vi_vn.json",
       "sha256": "3a4323759f8c001a0b70b54388ef7ffd5e2a03e1c9c4e0a30aecf40d417d5141",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/zh_cn.json",
       "sha256": "9524c359b6e23d3493c061bc4d22327689520f83bef780a072134e4a9b318375",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/.crowdin/zh_tw.json",
       "sha256": "1a48c5ae86bd6f8e129ee15ce77ce7fbf7a22b3fccf0412e72995c76e4705837",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/client.toml",
       "sha256": "c7941fd095b4fed8e6c1a5ca754f21958aabfc461b9744937b778a1bcc370967",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/meta_cache.json",
       "sha256": "c920abea733735a21c2c683ac159145e4a4bf7b7d138670000bf2305a241ebde",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/config.toml",
       "sha256": "d06ccd29d6212ae0849d0840a7b4f972631770c702583052cdb1907c159e9c48",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/cs_cz.toml",
       "sha256": "e2bd705432559def4373451ef922f1cacbc5358bc2dca7abc3b0a36bf4a47155",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/de_de.toml",
       "sha256": "29fab82d4a3280d63e9df7a0f02473b0098f3b5312979ea61aaf8f4b187eaa19",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/es_es.toml",
       "sha256": "f434de429907bd810d018ba0db4584eb63f3a1dfbd8fa0d374ca8342416a0017",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/fr_fr.toml",
       "sha256": "59931182a23c8691011180014ab5cdf8d676a64d129b55175a8521e24d67ffb7",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/he_il.toml",
       "sha256": "fa6fded3bbb26f21f9e7ef521370c6d4ce368529cbe927eee741467e75e04817",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/ja_jp.toml",
       "sha256": "1f83c01943a55663177bdb991a7b1bcef23450f2996467f70f51ca4b8c72dd0b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/ko_kr.toml",
       "sha256": "df06537abcd1e218d48357beec47441cc43c3dcf2c318bfd22b921244d81fa0d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/pl_pl.toml",
       "sha256": "06196ef2e05c14f360d561e08ac5ebf9ef89272161b6ce382c312bece82196af",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/pt_br.toml",
       "sha256": "a3931d10e96140e381350850744c702cc9d7c1a4aac264dd996e2a21a8144aee",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/ru_ru.toml",
       "sha256": "c0c45c94a604050a478cbb63a77ab1167122a5b52f53564da1165243cfacf643",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/sr_sp.toml",
       "sha256": "c57dbb188dc1f66a9d96d4c97817884483823b66256dce711fd3c810b8574c29",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/timestamp",
       "sha256": "194eaf438afd0ff8704a6b5084c89c57bd2cf6f68087c7d6d1b2ba65cbf315b4",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/tr_tr.toml",
       "sha256": "15ff4d54e5e592ca5d4ea70af061bfb8f820dabc878eb583b21367c441a78807",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/tt_ru.toml",
       "sha256": "4381a87ef626fa46045c8322e8431d902eb8bb9ff4f4fbbbc546e65a17975844",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/uk_ua.toml",
       "sha256": "1f9cafc386ca07036f9dc4cb84175fe0d222111db44a74dd9043981dbe02a102",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/vi_vn.toml",
       "sha256": "cc8fb926bba76906efd205dd5b2f4a582956998bc95b7e26a5d14f2af43cd1d9",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/zh_cn.toml",
       "sha256": "503c383b6921681dbc7c2896cea946ded969d4d62ab2f439bd7ffb33f1d24310",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/.crowdin/zh_tw.toml",
       "sha256": "cb5ad0855fe3bf0a298de8d02e6e91d76c9c4e3a21ab206297c71b745eb1cfc7",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/cs_cz.toml",
       "sha256": "2b3b8de430e2db070a40939384513bccabe8f6ce17808c35437440aa3caf2932",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/de_de.toml",
       "sha256": "9fc73031a7de8225670bf43c35b545be21c665bc9fb501b7005e4633b3ab0a88",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/en_us.toml",
       "sha256": "a3ffc8d6709904df88d81d4fddbf7c54185faf1595519a13288f78be8d287ced",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/es_es.toml",
       "sha256": "2cfd2e058a09fbd0fc2d6bb7d5eda62f1f322b103be3d33a835e39dea463c1b3",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/fr_fr.toml",
       "sha256": "e8974fccbb16c616728967bf1e45eedfdfb849b12a6f1b91b398d1da3ffea988",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/he_il.toml",
       "sha256": "c499b39e46b90cba9bd875b15f119d8948a6ec45782e6482f03ffae1bdbb5856",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/ja_jp.toml",
       "sha256": "664fb25e829713ca1e18c53ebcb8a4f88daf991c3fc8037e433463c1b9005513",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/ko_kr.toml",
       "sha256": "68bb146f89fe3c6ba23c688e51cdb7f5415294230966ff185afebe90d8b422ac",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/pl_pl.toml",
       "sha256": "904c5cffcfa2a5f142e397154447b4b138b5c50516cd2858412c4f254177f733",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/pt_br.toml",
       "sha256": "d7849d3e40e584131d615b67d2c3abaaf63ed0d77dc7646818fc4341cf83eefb",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/ru_ru.toml",
       "sha256": "433c2ac6f698e6e5ab8011db239c242b23edc00248c1f0bd5ea74e5fd34d5506",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/sr_sp.toml",
       "sha256": "cf677324308202c1259a0989327c164d5d2fabda6705f03da94bbb5325938e6d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/tr_tr.toml",
       "sha256": "86b4cce6dcb6b150dbce6311f3337e51a743d87a6f7edb2f0d88e1490e982446",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/tt_ru.toml",
       "sha256": "c6f05167951ab06e56aa8d881782e7892cdd3f5eed5d9823dea5610cba4e7b76",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/uk_ua.toml",
       "sha256": "532b19f1f11994022cd7a51cd655a24fdae99fa91c31b1cd5c80f1546abac55a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/vi_vn.toml",
       "sha256": "61be1df040e997228d9ab523089ec836df18b4c7d73ddfb5d2ea8c46dba74efa",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/zh_cn.toml",
       "sha256": "53f32195245cbe77c14678e8f7110922dd19bcbb90cfd5c5e9742696da1a6220",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/languages/zh_tw.toml",
       "sha256": "3bd383cba134a2baffe26afcf93866259e2b4b1338887cf77495efbcbf0d78d5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/plasmovoice/server/voice_mutes.json",
       "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/config.toml",
       "sha256": "cb48c5436af5576fba55bd00eb32ec1a2fdfe90695bce7a93b171e43286bd8de",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/.crowdin/es_es.toml",
       "sha256": "e5c5fdbb7304e6837e7c06d187afea6920437f83d24209fc332c6f860ee06c35",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/.crowdin/he_il.toml",
       "sha256": "3b93b6a7a888e6aa134cca27e8d337d6d09ddfa6aca22b919284bb4ef041dfe8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/.crowdin/ko_kr.toml",
       "sha256": "57f41c36623456cd25d3163963659d338ae08f28d18af3838869e063a4278a8e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/.crowdin/pl_pl.toml",
       "sha256": "fef3ac5449f2eaf19d9c4c72391b60235e3ddfd96f3e7499947115831a037332",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/.crowdin/pt_br.toml",
       "sha256": "3ab6c89dd1b0f0742a10195778d5109ef967674046e03d96e3a866fbf57b124a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/.crowdin/ru_ru.toml",
       "sha256": "cc5e98b74eb3701d6ee8d94f65478dbf214c3e585edd5d5131b5ecd4f0e997c8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/.crowdin/timestamp",
       "sha256": "94912310d972a49760bc4bd4a105467bc64ec985a76bbc04f0a370b08387b59f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/.crowdin/tt_ru.toml",
       "sha256": "3dffd9424013f20a7742002f0b6e08a212c7af1b7f3c9280d08e08046d420f28",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/.crowdin/vi_vn.toml",
       "sha256": "2e4263022cf663104b3a4e136b456c6500f89cdc595a9d74c315230972c88fda",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/.crowdin/zh_cn.toml",
       "sha256": "dedf1f390cbd5d1540a9090a2e46f6dcc1af5a4bccd1094468d80f1221dcebe8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/.crowdin/zh_tw.toml",
       "sha256": "0b31568920565723193e0fe0ff4eb1606176b085e8e147e609ac50a0da6e6a99",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/en_us.toml",
       "sha256": "c71444565af45eca1daadee9c0b7bf4430679fdae817f7fdc89781b10b0a66f2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/es_es.toml",
       "sha256": "14aaf34834f92e1507832dbb83b3ec556a1ba38f14f4843901393fbb9b2d3528",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/he_il.toml",
       "sha256": "1db4a96c6f580aa3f3ce9849833e7c653c51dbb63baefca0bef56236c2875a12",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/ko_kr.toml",
       "sha256": "02d9bd9b0fd9757a5ca5f8fd5478e753ca9300649f989f155d98d85a8dc78198",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/pl_pl.toml",
       "sha256": "e0a54b1450e3f71a31c011b73ef9fd4ab518c2e622b5fc9c7d2c728a542c5f80",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/pt_br.toml",
       "sha256": "f46ec3d47b5bc69b686ab72bf6b83eaff21e7d9713f988e403acd5de243b940c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/ru_ru.toml",
       "sha256": "990f9eeee98a6aa65dd5fcecedd6afc1cdea45070d673d7064a865cbd09253c5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/tt_ru.toml",
       "sha256": "9c994fa7a3d1ccf8f067dd84efb0a41dfb66b03f8632457b86c38d365bfb8e0a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/vi_vn.toml",
       "sha256": "9b4358b411c757797230a30e69396316eefc1634eda1fd113a576aeb9c2db793",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/zh_cn.toml",
       "sha256": "67e25144247626fd5c2f44656e3c6ea81d8bb2a3747d2ce6cef41178054dee1d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-broadcast/languages/zh_tw.toml",
       "sha256": "b09cd0f1b7e6a0fdc3337f11f7e54b19543f80b3cd0b6982ed8794cb0dbde250",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-flashback/config.toml",
       "sha256": "1d8369bc0572a3b8154f6ff97affe7afee2fcadbae2ec9c838fd642b864d4b52",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/config.toml",
       "sha256": "fb1f7801848209500355320c2e4a1c873890c97415a16495233a92ab0f96115f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/.crowdin/es_es.toml",
       "sha256": "36bfa1fc63e066cfb4dc23084dc0bc55a366fecda890351f9f408186b4b11df0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/.crowdin/he_il.toml",
       "sha256": "0a95196117e605d5b74ef938942f111ceee3e7b3b50df585abb21ae9d16011e2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/.crowdin/ko_kr.toml",
       "sha256": "ec6edcd34885ceb471e82c72bbc297ec54e00cac00837f9e47dbf5c6a43d5089",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/.crowdin/pl_pl.toml",
       "sha256": "31524a60d63647eaf2ae500c7ec56cde2c861002f95d8e4c7ded35520daf74c9",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/.crowdin/pt_br.toml",
       "sha256": "b5b8e2031af9e4fb1c3fb092779649dfe87732b96b14961b3dc0cdf060d3e0a4",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/.crowdin/ru_ru.toml",
       "sha256": "ddbcf0fb02db66ccb90f94f1fd7b3e79980fbb9c9f32725c84e1765762e13219",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/.crowdin/timestamp",
       "sha256": "94912310d972a49760bc4bd4a105467bc64ec985a76bbc04f0a370b08387b59f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/.crowdin/tt_ru.toml",
       "sha256": "04e81ad7fd2127c496a4dfc436319f1a32bb2f5a8a09df6cd9a87491e989ff0a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/.crowdin/vi_vn.toml",
       "sha256": "f20987730e4ca5e68e5f7c3e681259a2b4b5160da56740e4d38335990611c115",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/.crowdin/zh_cn.toml",
       "sha256": "8cf3989bf1b24d88479a3914e6574402c5c01cc6c84e2c98be01fedf60d934d8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/.crowdin/zh_tw.toml",
       "sha256": "9ddecba4ea8f517b71806b677db7a4ed03c2afe504a9e87d8bbdc0ba78b1f0b8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/en_us.toml",
       "sha256": "eb7ead670e6e6279fbb54522b0acf55c58fbf5c77ccab32bc881bf0b30c65c57",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/es_es.toml",
       "sha256": "36bfa1fc63e066cfb4dc23084dc0bc55a366fecda890351f9f408186b4b11df0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/he_il.toml",
       "sha256": "0a95196117e605d5b74ef938942f111ceee3e7b3b50df585abb21ae9d16011e2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/ko_kr.toml",
       "sha256": "ec6edcd34885ceb471e82c72bbc297ec54e00cac00837f9e47dbf5c6a43d5089",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/pl_pl.toml",
       "sha256": "31524a60d63647eaf2ae500c7ec56cde2c861002f95d8e4c7ded35520daf74c9",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/pt_br.toml",
       "sha256": "b5b8e2031af9e4fb1c3fb092779649dfe87732b96b14961b3dc0cdf060d3e0a4",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/ru_ru.toml",
       "sha256": "ddbcf0fb02db66ccb90f94f1fd7b3e79980fbb9c9f32725c84e1765762e13219",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/tt_ru.toml",
       "sha256": "04e81ad7fd2127c496a4dfc436319f1a32bb2f5a8a09df6cd9a87491e989ff0a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/vi_vn.toml",
       "sha256": "f20987730e4ca5e68e5f7c3e681259a2b4b5160da56740e4d38335990611c115",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/zh_cn.toml",
       "sha256": "8cf3989bf1b24d88479a3914e6574402c5c01cc6c84e2c98be01fedf60d934d8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-priority/languages/zh_tw.toml",
       "sha256": "9ddecba4ea8f517b71806b677db7a4ed03c2afe504a9e87d8bbdc0ba78b1f0b8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-sculk/config.toml",
       "sha256": "8fc77d1a7191e2e9a9c0ef1a97604c8684e0d2bc23a2f0481c8eedb5df1f0b37",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-spectator/config.toml",
       "sha256": "d5c5b6e3dd3fc88f6a99079d01610071d23612922921dcfc78ccba2e64aa3ba1",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/config.toml",
       "sha256": "699790360757a563d86af5e0aad678898151b33d12c950797483e45347d90a12",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/.crowdin/es_es.toml",
       "sha256": "7a925a58e1c23dce28d1af820d5e349c632de4f1ca7d2499c5afb93bce8f9d04",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/.crowdin/he_il.toml",
       "sha256": "55bd12676b5f5d35284c563aca051f957ba81b559cfcaed750e42420bd72da96",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/.crowdin/ko_kr.toml",
       "sha256": "8e39085259fca754fabbcc5d76454983f9a3705c5bf9d262300f23f79203c7e5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/.crowdin/pl_pl.toml",
       "sha256": "5604c3a23ad67be8e8dd0f5bb5681e9412259c655657d93bbabd0f0edfe32168",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/.crowdin/pt_br.toml",
       "sha256": "6faedbe8c5de4fed9d5000ef1786ea99ea2857cc1c297b28a3b9f5eccd1bc331",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/.crowdin/ru_ru.toml",
       "sha256": "deb8a9b787138306e090fb05f39bcef980f82711a81c06dccefa3ca0ebc1379b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/.crowdin/timestamp",
       "sha256": "94912310d972a49760bc4bd4a105467bc64ec985a76bbc04f0a370b08387b59f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/.crowdin/tt_ru.toml",
       "sha256": "d7c0ed7591d9ae483e4728d4b960afb9983ececeebe3e2babdac6d5f72e3062d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/.crowdin/vi_vn.toml",
       "sha256": "e04a925dfce13f89a6cd3c0f5e68b4ee494898772ad6944f412b9adb93ede001",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/.crowdin/zh_cn.toml",
       "sha256": "a5f6c6e778a697bf4d9014739747694eefdedcbf02854a0dda05d9ebae01a9f5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/.crowdin/zh_tw.toml",
       "sha256": "3d3a9d64637c9d0250851466c0dcc38a57dabdc56de6a1fbc083dca0d6aed312",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/en_us.toml",
       "sha256": "a5922e6230806c2f1cd791c5cc6d93d67fc3bdbdb346436912b6016503813a7d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/es_es.toml",
       "sha256": "7a925a58e1c23dce28d1af820d5e349c632de4f1ca7d2499c5afb93bce8f9d04",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/he_il.toml",
       "sha256": "55bd12676b5f5d35284c563aca051f957ba81b559cfcaed750e42420bd72da96",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/ko_kr.toml",
       "sha256": "8e39085259fca754fabbcc5d76454983f9a3705c5bf9d262300f23f79203c7e5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/pl_pl.toml",
       "sha256": "5604c3a23ad67be8e8dd0f5bb5681e9412259c655657d93bbabd0f0edfe32168",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/pt_br.toml",
       "sha256": "6faedbe8c5de4fed9d5000ef1786ea99ea2857cc1c297b28a3b9f5eccd1bc331",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/ru_ru.toml",
       "sha256": "deb8a9b787138306e090fb05f39bcef980f82711a81c06dccefa3ca0ebc1379b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/tt_ru.toml",
       "sha256": "d7c0ed7591d9ae483e4728d4b960afb9983ececeebe3e2babdac6d5f72e3062d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/vi_vn.toml",
       "sha256": "e04a925dfce13f89a6cd3c0f5e68b4ee494898772ad6944f412b9adb93ede001",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/zh_cn.toml",
       "sha256": "a5f6c6e778a697bf4d9014739747694eefdedcbf02854a0dda05d9ebae01a9f5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-addon-whisper/languages/zh_tw.toml",
       "sha256": "3d3a9d64637c9d0250851466c0dcc38a57dabdc56de6a1fbc083dca0d6aed312",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-better-mute-state.json",
       "sha256": "91697085b62ebf3c9f0f3b4d21192765903b7a507c2682572371f5365577bc62",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-voice-changer/server.properties",
       "sha256": "010d6dabd0b24d3e3f0bb6a9fabdaee61d644b1f0f730b26689936db4a1b91a0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/pv-voice-changer/shared-voices/README.txt",
       "sha256": "a2af1cc760d5e899f806a3a0ae405eeb7da0a21bae7350a55f2c10ae6373c2fe",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/scalablelux.properties",
       "sha256": "5f7956b7cd3c30693c15d589139f3f0e62c373e1feb1f7951b32341a450c81fe",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/screentext/screentext_displays.json",
       "sha256": "2bf38afee5d5b2e807134f39673442aa8838c8c5adfd025d6045f4169f5df9a8",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/shieldfixes.json",
       "sha256": "59ef263634eb3dccd2af297740b801a0df8f67905c628a0fcc83778cbcd88e3f",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/shieldfixes.json.legacy.bak",
       "sha256": "2a3fb507d4db2cfd35b73aee93bc123c9713b66c4839344460d0bb50a9651099",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/smoothgui.json",
       "sha256": "f74306bbab8ba368c630a1c57d730b888cdb0ef1fd58bbb891a649cfb606c6af",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/smoothscroll.json",
       "sha256": "12672919c7637eddf10cae6eb1a5ee8496e70520518168e96cdd36a0b8715193",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/smoothswapping.json",
       "sha256": "3edb7a3cca0e7c3ec09f642516aba923bd8eba7ca414289a4103912fd24a7e66",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/sodium-extra-options.json",
       "sha256": "40036c9cc448bc0e56d64363b7b300b87fe5064997ff3590c07b59918bab02a0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/sodium-extra.properties",
       "sha256": "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/sodium-fingerprint.json",
       "sha256": "920ead3a7d09133101adf3c182f6c1d89fa58d1beb1445b768fca88eebb463aa",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/sodium-mixins.properties",
       "sha256": "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/sodium-options.json",
       "sha256": "4056d1df6ceaf99ce534f5f61bf978bc2f6d62381deed617cf361e180e1f1ca4",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/sodium-shadowy-path-blocks-options.json",
       "sha256": "25baba4e198fbefd6656a38dcf0cdc3e7ccef211221b4f5218d22a778d1853fa",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/stfu.json5",
       "sha256": "f37ab76ea974683e4a84dd46fb6d6b141ecb126f532b5e5608a17f296669c53c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/threadtweak.json",
       "sha256": "7eb2c9832f1adc79eb19fe0c0262d9cb7ed551cc59f79d4bdcf9373c3194c2c5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/toadlib_config.json",
       "sha256": "72b413edaabeffab2ffd0032064feb06adaa55eb2ef20f154c42ef1d98581fc1",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/toomanyplayers.json",
       "sha256": "f4d7a0330cbda52dbc472202550dcdefba8f7c8ebe3c88b0105cabce8d0af64e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/transition.json",
       "sha256": "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/trender.json",
       "sha256": "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/tt20/block_entity_mask.json",
       "sha256": "ff334879cf2146f183ff4dd34dd8ef7860165e9f5bb1298689376ac95756a93b",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/tt20/config.json",
       "sha256": "5bb958bac9bdc213ed9b7625ccf043736cf2a1261b055b05f1e210b0aed12084",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/vanillabackport-client.toml",
       "sha256": "c3e308cff3da46187f92b65ab8f56d3aa71c138a58bc357629076af36627d374",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/vanillabackport-common.toml",
       "sha256": "9e242b86594c5fae99a76f1bc4fe57213088be1c5f67ed909119dd3167e9d021",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/vbextras-client.json",
       "sha256": "c4ae96fc1137ac02bf94d829ba4f8f4e1e9e379839fb1acaea54b325cacc25d0",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/vbextras.json",
       "sha256": "5703783aa4d69332920984c28fd65ad4e4e27539a5e6f17d530b85acd63c319a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/visuality.json",
       "sha256": "1561b99ae57ede995dfb64a91ac5b53dd877f57e4a8f1859526da84511bcec07",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/vmp.properties",
       "sha256": "6c0d40e6ca7f8724abf065b25c1c3ddfccdcb8a04da1eaa8f45a08cef46dff80",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/WalksyLib/walksylib.json",
       "sha256": "57526ff5d7b872ab98953bcb86ca2b835309a7a2328c5e4b341f03cb6115a0ca",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/waterconfig.toml",
       "sha256": "e5806ca350b26f9c299c7b75728f3f9c0664c286470daa027e4ce547097b90a5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/waterframes-client.json",
       "sha256": "0104572c4a14431c967d9871c73153a2bbec12398a0498c7e2272c349a4a23fe",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/waterframes.json",
       "sha256": "1d08043a023fae7d8e8af1adb0dcab33e963c0c73d7a81289e27c2637e3c013d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/watermedia.toml",
       "sha256": "7826bfd3bb335d0a87f109f8dedda71c3ddba4838b6e720d90eb3db9ccc5ac85",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/waveycapes.json",
       "sha256": "1da99d26f48e54631db80aecf731bd0e107a4e6e92db46964491bf0bb104f13e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/WildfireGender/7b8326c0-9e7d-4093-9a51-b7c60e73fbe8.json",
       "sha256": "a0b5f236b6e7290c3e8773b683460003b9aaa2f0e9036cf1a27b4c6b23fbbe11",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/wintertales-client.json",
       "sha256": "ad19183b7f93b71a446fa0c6176da2937e4f39b1f43c974581cc163d9eaf5143",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/wintertales-client.json.bak",
       "sha256": "2c14370d0f513e275343a9e4f6d50ed2db9e470ba266c1e62c6ba923011cc012",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/wintertales-eyes.json",
       "sha256": "f8bd2943183efd658e136b0e034f4d31102805b3e0019fe5021dbd43392aab80",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/wintertales.json",
       "sha256": "d08f4d23505ef9b94f985c372e5031fe6a5d8b42bdfd91be0c86ec61523f0e81",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/xaero/lib/client.cfg",
       "sha256": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/xaero/lib/common.cfg",
       "sha256": "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/xaero/lib/profiles/default.cfg",
       "sha256": "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/xaero/lib/server_profiles/default.cfg",
       "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/xaero/world-map/client.cfg",
       "sha256": "f6f123d453800890e4df04e5cd60185bcb9b0e62c6248c0126eff02c88410ec9",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/xaero/world-map/common.cfg",
       "sha256": "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/xaero/world-map/profiles/default.cfg",
       "sha256": "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/xaero/world-map/server_profiles/default.cfg",
       "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/yacl.json5",
       "sha256": "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "config/zfastnoise.mixin.toml",
       "sha256": "499aa3c5ea711da5a5854bba9f0a57522c68c426857ef9603d1ebd597d0c04b4",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "resourcepacks/WinterTales-estudio/assets/wintertales/models/item/backpack.json",
       "sha256": "2742068c3da9365db8838c6c80478591135c079c98c03800b7490d5aed97dd82",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "resourcepacks/WinterTales-estudio/assets/wintertales/textures/item/backpack.png",
       "sha256": "3c391a5d425d90817d10b9bf6141db4b921bdd5ce7d919690250b69006a71982",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "resourcepacks/WinterTales-estudio/pack.mcmeta",
       "sha256": "2b8ea736924e12c112e54756db0c0d5d37b2dcaaa3ea04087bc21bfb8cf89c18",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
-    },
-    {
-      "path": "bivrik/common.json",
-      "sha256": "d75de7d0d9fa47647badd16201e8212222746bc5f4f5e9408e5e14484a6a1840",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
-    },
-    {
-      "path": "bivrik/mods/fancytoasts.json",
-      "sha256": "baf7d6b80018ee595e714ceeb4421af019edaf4a9d7d72a7180c53f15475b659",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
-    },
-    {
-      "path": "data/fabricDefaultResourcePacks.dat",
-      "sha256": "02714fa07345386cae41207edc793bad1ae95f41d5c67729e2d47876ce0991a5",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
-    },
-    {
-      "path": "dynamic-resource-pack-cache/hash.txt",
-      "sha256": "311e2430bc8884b39925bbb0c0f84b788fe094355e1e5c4ad2282bec70437d5d",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
-    },
-    {
-      "path": "justzoom_instance_data/persistence_data.json",
-      "sha256": "cecc8d92cda2ac54353eb1b735c6c240fb6d348de6636443b3970660e4283101",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
-    },
-    {
-      "path": "morpher/overlays/example.json",
-      "sha256": "b816ea59e6fde1606dc4ca5bdf8c1e6c030ed49c88ac3187f33fe66546221ec7",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     },
     {
       "path": "fport1-defaults/options.txt",
       "sha256": "ab57bf889b63cd5e966f5d59108aeae25ddffba952ff3fd5edf5b967e8bb2975",
-      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.0.0/files.zip"
+      "url": "https://github.com/Fport1/wintertalespruebas/releases/download/v1.1.0/files.zip"
     }
   ],
   "thumbnail": "https://raw.githubusercontent.com/Fport1/wintertalespruebas/main/thumbnail.png"
